@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1798679399 source:d:\c++ programming\algocore\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<limits>
+
